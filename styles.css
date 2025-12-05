@@ -1,0 +1,97 @@
+:root {
+  --bg: #0f1724;
+  --accent: #6ee7b7;
+  --muted: #9aa7b2;
+  --radius: 12px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0f1724;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #e6eef3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.card {
+  background: #101a2b;
+  padding: 25px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), #60a5fa);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  color: #062a25;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: transparent;
+  color: white;
+  margin-top: 6px;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: var(--accent);
+  color: #042023;
+  font-weight: bold;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.divider {
+  text-align: center;
+  margin: 15px 0;
+  color: var(--muted);
+}
+
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--muted);
+  cursor: pointer;
+}
